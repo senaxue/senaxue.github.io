@@ -1,0 +1,36 @@
+西班牙,#genre#
+24 Horas 新闻,https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
+24 Horas Catalunya,https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
+La 1 Catalunya,https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main.m3u8
+La 2 Catalunya,https://ztnr.rtve.es/ztnr/3987218.m3u8
+Teledeporte 体育,https://rtvelivestream.akamaized.net/tdp_main_dvr_1080.m3u8
+Clan 少儿,https://rtvelivestream.akamaized.net/clan_main_dvr_1080.m3u8
+TV3,https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8
+3CatInfo 新闻,https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+Esport3 体育,https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+SX3 少儿,https://directes-tv-es.3catdirectes.cat/live-origin/super3-hls/master.m3u8
+Beteve 巴塞罗那,https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
+La 1 全国,https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
+La 2 全国,https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
+TRECE,https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
+BOM Cine 电影,https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
+Squirrel 电影,https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+西班牙地方台,#genre#
+Canal Sur 安达卢西亚,https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
+Canal Sur Noticias 新闻,https://rtva-channel42.flumotion.cloud/playlist.m3u8
+TVG 加利西亚,https://crtvg-europa.flumotion.cloud/playlist_dvr.m3u8
+TVG 2 加利西亚,https://crtvg-tvg2.flumotion.cloud/playlist_dvr.m3u8
+ETB 1 巴斯克,https://cdn1.etbon.eus/etb1/index.m3u8
+ETB 2 巴斯克,https://cdn1.etbon.eus/etb2/index.m3u8
+新闻体育,#genre#
+Euronews 欧洲新闻西语,https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
+El País 国家报,https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8
+Real Madrid TV 皇马台,https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+Top Barça 巴萨台,https://amg17560-fcb-amg17560c2-samsung-es-9803.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcaspanish-samsunges/playlist.m3u8
+Vinx TV 体育,https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
+国际,#genre#
+DW Español 西语,https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
+DW English,https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+CCTV+ 1 新闻,https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
+测试,#genre#
+苹果测试流,https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
